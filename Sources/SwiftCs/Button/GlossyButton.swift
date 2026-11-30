@@ -82,10 +82,11 @@ public struct GlossyButton<Label: View>: View {
                         })
                         .frame(width: .infinity, height: .infinity)
                         .gesture(
-                        DragGesture(minimumDistance: 0)
-                            .updating($isPressed) { _, state, _ in
-                                state = true
-                            }
+                            DragGesture(minimumDistance: 0)
+                                .updating($isPressed) { _, state, _ in
+                                    state = true
+                                }
+                        )
                     }
                     .gesture(
                         DragGesture(minimumDistance: 0)
