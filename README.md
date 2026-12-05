@@ -18,37 +18,42 @@ Add package dependency using this link (https://github.com/navaxichizann/SwiftCs
 ### Project Structure
 
 ```
-As&Re/
-├── ColorPallet1.png
-├── ColorPallet2.png
-├── ColorPallet3.png
-└── ColorPallet4.png
-SwiftCs-SwiftCustoms/
+SwiftCs/
+├── .github/
+│   └── FUNDING.yml
+├── As&Re/
+│   ├── ColorPallet1.png
+│   ├── ColorPallet2.png
+│   ├── ColorPallet3.png
+│   └── ColorPallet4.png
 ├── LICENSE
 ├── Package.swift
 ├── README.md
 └── Sources/
     └── SwiftCs/
-        ├── Button/
-        │   ├── GlossyButton.swift *Ver: 1.2.0:1.1.0*
-        │   └── GlossyButton_htu.md
-        ├── EasyFeatures/
-        │   ├── Features/
-        │   │   ├── FeatureList-EF.swift *Ver: 1.2.0:1.1.5*
-        │   │   ├── FeatureList_htu.md
-        │   │   └── Gradients-EF.swift *Under Development*
-        │   └── Structure/
-        │       ├── Color/
-        │       │   ├── CPallet-GrayScale.swift *Ver: 1.2.0:1.1.7*
-        │       │   ├── CPallet-OreColorDark.swift *Ver: 1.2.0:1.1.8*
-        │       │   ├── CPallet-OreColorLight.swift *Ver: 1.2.0:1.1.8*
-        │       │   ├── CPallet-SubBase1.swift *Ver: 1.2.0:1.1.7*
-        │       │   └── ColorPallet_htu.md
-        │       └── Shapes/
-        │           ├── TriangleShape.swift *Ver: 1.2.0:1.2.0*
-        │           └── RightTriangleShape.swift *Ver: 1.2.0:1.2.0*
-        └── Toggle/
-            ├── GlossyToggle.swift *Ver: 1.2.0:1.0.04*
-            ├── GlossyToggle_htu.md
-            └── LightSwitchToggle.swift *Not in to-do list*
+        ├── Assets/
+        │   └── CodeAssets.swift
+        └── UIEle/
+            ├── Button/
+            │   ├── GlossyButton.swift
+            │   └── GlossyButton_htu.md
+            ├── EasyFeatures/
+            │   ├── Features/
+            │   │   ├── FeatureList-EF.swift
+            │   │   ├── FeatureList_htu.md
+            │   │   └── Gradients-EF.swift
+            │   └── Structure/
+            │       ├── Color/
+            │       │   ├── CPallet-GrayScale.swift
+            │       │   ├── CPallet-OreColorDark.swift
+            │       │   ├── CPallet-OreColorLight.swift
+            │       │   ├── CPallet-SubBase1.swift
+            │       │   └── ColorPallet_htu.md
+            │       └── Shape/
+            │           ├── RightTriangleShape.swift
+            │           └── TriangleShape.swift
+            └── Toggle/
+                ├── GlossyToggle.swift
+                ├── GlossyToggle_htu.md
+                └── LightSwitchToggle.swift
 ```
