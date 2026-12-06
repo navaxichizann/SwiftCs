@@ -5,6 +5,8 @@ A lightweight, customizable Swift package offering custom UI components, shapes,
 
 ※ Made Specifically for Apple ecosystem 26 up.
 
+※ Made with SwiftUI with Swift tools version 6.2.
+
 ### Features
 
 1. CustomColors
@@ -29,34 +31,36 @@ SwiftCs/
 │   ├── ColorPallet2.png
 │   ├── ColorPallet3.png
 │   └── ColorPallet4.png
-├── LICENSE
-├── Package.swift
-├── README.md
+├── LICENSE *Unlicense License*
+├── Package.swift *SwiftTools 6.2*
+├── README.md *Up to date*
 └── Sources/
     └── SwiftCs/
         ├── Assets/
-        │   └── CodeAssets.swift
+        │   └── CodeAssets.swift *Nothing here yet*
         └── UIEle/
             ├── Button/
-            │   ├── GlossyButton.swift
-            │   └── GlossyButton_htu.md
+            │   ├── GlossyButton.swift *Ver: 1.2.2:1.1.3*
+            │   └── GlossyButton_htu.md *Up to date*
             ├── EasyFeatures/
             │   ├── Features/
-            │   │   ├── FeatureList-EF.swift
-            │   │   ├── FeatureList_htu.md
-            │   │   └── Gradients-EF.swift
+            │   │   ├── FeatureList-EF.swift *Ver: 1.2.2:1.1.5—Feature Not up to date*
+            │   │   ├── FeatureList_htu.md *Up to date*
+            │   │   └── Gradients-EF.swift *Nothing here yet*
             │   └── Structure/
             │       ├── Color/
-            │       │   ├── CPallet-GrayScale.swift
-            │       │   ├── CPallet-OreColorDark.swift
-            │       │   ├── CPallet-OreColorLight.swift
-            │       │   ├── CPallet-SubBase1.swift
-            │       │   └── ColorPallet_htu.md
+            │       │   ├── CPallet-GrayScale.swift *Ver: 1.2.2:1.1.7*
+            │       │   ├── CPallet-OreColorDark.swift *Ver: 1.2.2:1.2.0*
+            │       │   ├── CPallet-OreColorLight.swift *Ver: 1.2.2:1.2.0*
+            │       │   ├── CPallet-SubBase1.swift *Ver: 1.2.2:1.1.7*
+            │       │   └── ColorPallet_htu.md *Up to date*
             │       └── Shape/
-            │           ├── RightTriangleShape.swift
-            │           └── TriangleShape.swift
+            │           ├── RightTriangleShape.swift *Ver: 1.2.2:1.2.1*
+            │           └── TriangleShape.swift *Ver: 1.2.2:1.2.1*
+            ├── Stepper/
+            │       └── GlossyStepper.swift *Ver: 1.2.2:1.2.2*
             └── Toggle/
-                ├── GlossyToggle.swift
-                ├── GlossyToggle_htu.md
-                └── LightSwitchToggle.swift
+                ├── GlossyToggle.swift *Ver: 1.2.2:1.0.03*
+                ├── GlossyToggle_htu.md *Up to date*
+                └── LightSwitchToggle.swift *Nothing here yet*
 ```
