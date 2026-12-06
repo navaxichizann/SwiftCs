@@ -1,15 +1,18 @@
 # SwiftCs (SwiftCustoms)
-*/SwiftCs Version: 1.2.0.7/Release/*
+*/SwiftCs Version: 1.2.2.5/Release/*
 
 A lightweight, customizable Swift package offering custom UI components, shapes, and utility features for SwiftUI applications.
+
+※ Made Specifically for Apple ecosystem 26 up.
 
 ### Features
 
 1. CustomColors
 2. FeatureList
 3. GlossyButton
-4. GlossyToggle
-5. TriangleShape
+4. GlossyStepper
+5. GlossyToggle
+6. TriangleShape
 
 ### Installation
 
