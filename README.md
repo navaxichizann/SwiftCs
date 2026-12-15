@@ -56,9 +56,11 @@ SwiftCs/
             │       │   └── ColorPallet_htu.md *Up to date*
             │       └── Shape/
             │           ├── RightTriangleShape.swift *Ver: 1.2.2:1.2.1*
-            │           └── TriangleShape.swift *Ver: 1.2.2:1.2.1*
+            │           ├── TriangleShape.swift *Ver: 1.2.2:1.2.1*
+		    │			└── TriangleShap_htu.md *Unfinished*
             ├── Stepper/
-            │       └── GlossyStepper.swift *Ver: 1.2.2:1.2.2*
+            │       ├── GlossyStepper.swift *Ver: 1.2.2:1.2.2*
+		    │		└── GlossyStepper_htu.md *Unfinished*
             └── Toggle/
                 ├── GlossyToggle.swift *Ver: 1.2.2:1.0.03*
                 ├── GlossyToggle_htu.md *Up to date*
