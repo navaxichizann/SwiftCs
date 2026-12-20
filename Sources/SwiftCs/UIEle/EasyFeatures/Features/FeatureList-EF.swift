@@ -123,7 +123,7 @@ public struct FeatureList: View {
                         VStack(spacing: 2){
                             Text("Made by Nvxxichizann on Github")
                                 .font(.system(size: 15, weight: .light, design: .rounded))
-                            Text("This project uses Unlicense License")
+                            Text("This project uses MIT License")
                                 .font(.system(size: 10, weight: .light, design: .rounded))
                         }
                         .padding(.top, 5)
